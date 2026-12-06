@@ -2,6 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The One-Sentence Office Joke-Off: inbox zero, defeated by its own fan mail.
+// Setup: inbox zero achieved. Turn: the inbox itself sends 47 congratulatory emails. Punchline: the achievement creates its own unread mail.
 const ENTRY =
   "I finally hit inbox zero, then opened my inbox to find 47 unread emails congratulating me on hitting inbox zero.";
 
